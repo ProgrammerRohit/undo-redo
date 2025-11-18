@@ -1,0 +1,35 @@
+h1{
+    text-align: center;
+}
+
+.btn-group{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+button{
+    width: 100px;
+    height: 30px;
+}
+
+.playground-canvas{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.canvas{
+    border: 1px solid black;
+    width: 80%;
+    height: 60vh;
+    margin-top: 20px;
+}
+
+.circle{
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: black;
+    border-radius: 50%;
+}
